@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitucha Armarinhos Avaré — Vídeos de propaganda</title>
+<style>body{margin:0;font-family:Arial,sans-serif;background:#3b2118;color:#fff;text-align:center}
+header{padding:22px 14px 8px}h1{margin:0;font-size:26px;color:#ffb6c9}p{color:#ffe7ee}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:16px;max-width:1100px;margin:auto}
+.card{background:#5a3325;border-radius:16px;padding:12px}video{width:100%;border-radius:12px;background:#000}
+h2{font-size:17px;margin:10px 0 4px}footer{padding:10px 14px 28px;color:#ffe7ee;font-size:15px}</style></head><body>
+<header><h1>PITUCHA ARMARINHOS — AVARÉ</h1><p>Prévia para analisar sem compromisso — toque em cada vídeo e veja com som 🔊<br>Pacote com 8 vídeos: R$ 80 (R$ 10 cada)</p></header>
+<div class="grid" id="g"></div>
+<footer>Rua Dr. Félix Fagundes, 290 — Vila Timóteo, Avaré/SP<br>WhatsApp (14) 99112-6518<br><br>Produzido por Vanderlei Apps</footer>
+<script>
+const v=[["01-toalhinha-lavabo","1. Toalhinha de lavabo — R$ 9,90"],["02-transfer-textil","2. Transfer têxtil infantil — R$ 10,90"],["03-fio-amigurumi","3. Fio Amigurumi Círculo — R$ 18,90"],["04-toalha-valitex","4. Toalha social Valitex — R$ 3,90"],["05-linha-pelicano-losango","5. Linha Pelicano e Losango — R$ 5,90"],["06-fitas-natal","6. Fitas e laços — a partir de R$ 5,00/m"],["07-tecido-toalha-natal","7. Tecido para toalha — R$ 19,90/m"],["08-passa-fita","8. Passa fita 10 metros — R$ 11,00"]];
+document.getElementById('g').innerHTML=v.map(x=>`<div class="card"><video controls playsinline preload="metadata" src="${x[0]}-AMOSTRA.mp4"></video><h2>${x[1]}</h2></div>`).join('');
+document.addEventListener('contextmenu',e=>{if(e.target.tagName==='VIDEO')e.preventDefault()});
+</script></body></html>
